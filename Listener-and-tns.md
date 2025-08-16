@@ -46,7 +46,7 @@ Then click on "OK"
 <img width="757" height="591" alt="image" src="https://github.com/user-attachments/assets/f7c38bbf-831d-4969-ac38-ac789c6b6b6c" />
 
 
-Now, click on "Add Address", to set listner address
+Now, click on "Add Address", to set listener address
 
 <img width="767" height="647" alt="image" src="https://github.com/user-attachments/assets/b059cd64-6f76-46b4-ab06-dc1bb6dc05fa" />
 
@@ -54,4 +54,24 @@ Here we need to enter details.
 
 <img width="770" height="645" alt="image" src="https://github.com/user-attachments/assets/5706b534-4c0f-4f53-8fb5-a3b29f405681" />
 
+
+Set Listener Location:
+
+<img width="437" height="577" alt="image" src="https://github.com/user-attachments/assets/b402af8b-39f3-42a7-ad31-9f5be02f92aa" />
+
+
+Now, we need to set "Database Services"
+After that click on "Add Database"
+
+Here we need to enter details as 
+Global Database Name: prod
+SID: prod
+
+<img width="451" height="582" alt="image" src="https://github.com/user-attachments/assets/ba085eb0-3272-4002-b572-f7983edc1c8c" />
+
+
+Now, at last we need to save this.
+File > Save Network Configuration
+
+<img width="752" height="331" alt="image" src="https://github.com/user-attachments/assets/3e80564d-6ac0-44d9-837b-f40d64a2ad7c" />
 
